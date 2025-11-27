@@ -162,3 +162,16 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# 한차트클라우드 설정 파일 (민감 정보 포함)
+config.py
+
+# 데이터 내보내기 디렉토리
+exports/
+*_export.csv
+*_export.xlsx
+
+# 임시 데이터 파일
+*.csv
+*.xlsx
+!config.example.py
