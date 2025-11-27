@@ -2,3 +2,9 @@ streamlit
 requests
 pandas
 openpyxl
+pyautogui
+pillow
+pytesseract
+opencv-python
+easyocr
+numpy
